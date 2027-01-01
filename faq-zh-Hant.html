@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>常見問題 · Todo Matrix 2.0</title>
+<meta name="description" content="Todo Matrix 2.0 · iPhone 與 iPad 使用指南 · 常見問題 · 年度九宮格 · 手動指標 · 人生印記與影片">
+<link rel="alternate" hreflang="en" href="faq-en.html"><link rel="alternate" hreflang="zh-Hant" href="faq-zh-Hant.html"><link rel="alternate" hreflang="ja" href="faq-ja.html"><link rel="alternate" hreflang="es" href="faq-es.html"><link rel="alternate" hreflang="de" href="faq-de.html"><link rel="alternate" hreflang="fr" href="faq-fr.html"><link rel="alternate" hreflang="hi" href="faq-hi.html"><link rel="alternate" hreflang="ar" href="faq-ar.html"><link rel="alternate" hreflang="bn" href="faq-bn.html"><link rel="alternate" hreflang="pt-BR" href="faq-pt-BR.html"><link rel="alternate" hreflang="id" href="faq-id.html"><link rel="alternate" hreflang="ur" href="faq-ur.html"><link rel="alternate" hreflang="ru" href="faq-ru.html"><link rel="alternate" hreflang="pcm" href="faq-pcm.html"><link rel="alternate" hreflang="arz" href="faq-arz.html"><link rel="alternate" hreflang="mr" href="faq-mr.html"><link rel="alternate" hreflang="vi" href="faq-vi.html"><link rel="alternate" hreflang="te" href="faq-te.html"><link rel="alternate" hreflang="sw" href="faq-sw.html"><link rel="alternate" hreflang="ha" href="faq-ha.html"><link rel="alternate" hreflang="zh-Hans" href="faq-zh-Hans.html"><link rel="alternate" hreflang="tr" href="faq-tr.html"><link rel="alternate" hreflang="ta" href="faq-ta.html"><link rel="alternate" hreflang="fil" href="faq-fil.html"><link rel="alternate" hreflang="ko" href="faq-ko.html"><link rel="alternate" hreflang="th" href="faq-th.html"><link rel="alternate" hreflang="el" href="faq-el.html">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#213d35;--green:#296b55;--line:#dcded4;--sub:#536b62;--paper:#fffcf4;--mint:#e0ede2;--gold:#9b6224}
+body{font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;background:#f4f3ec;color:var(--ink);margin:0}
+a{color:var(--green);text-underline-offset:.28em;text-decoration-thickness:1px}
+a:hover{text-decoration:underline}
+a,button,input,select,summary{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #ad671e;outline-offset:4px}
+[hidden]{display:none!important}
+header,main,footer{width:min(1096px,92%);margin:auto}
+header,nav,footer,.logo,.row,.tabs a,.quick,.box,h2,summary{display:flex;align-items:center}
+header,footer,.row{justify-content:space-between}
+header{min-height:84px}
+header a,footer a,.tabs a,.quick a{text-decoration:none}
+.logo{gap:10px;font-size:1.23rem;letter-spacing:-.04em;font-weight:750;color:var(--ink)}
+.logo i{color:white;font:700 22px/33px system-ui;text-align:center;width:33px;background:var(--green);border-radius:9px;transform:rotate(-6deg)}
+nav{gap:24px;font-size:.94rem;font-weight:530}
+.hero{isolation:isolate;position:relative;overflow:hidden;padding:34px 5%;background:linear-gradient(90deg,transparent 2.5%,#de948a55 2.5%,#de948a55 calc(2.5% + 1px),transparent calc(2.5% + 1px)),repeating-linear-gradient(transparent 0 33px,#48625410 33px 34px),var(--paper);border:1px solid #dddccf;border-radius:23px;box-shadow:0 5px 0 #26352f08}
+.hero>svg{position:absolute;z-index:-1;right:3%;top:5%;width:31%;height:88%}
+.kicker{display:flex;align-items:center;gap:12px;font-size:.87rem;font-weight:600;color:var(--sub)}
+.kicker span,.pro{font-weight:650;display:inline-block;border-radius:6px;color:#285a46;background:var(--mint);padding:2px 9px}
+h1{font-size:clamp(2.2rem,4vw,3.3rem);line-height:1.2;letter-spacing:.025em;margin:12px 0 6px}
+.hero p{color:var(--sub);margin:0 0 19px;font-size:.95rem}
+.box{background:#fff;border:1.5px solid #99b7a5;border-radius:14px;box-shadow:0 3px 7px #3547310b;max-width:65%;padding:5px 7px 5px 18px;gap:11px}
+.box:focus-within{outline:3px solid #447e5c36;border-color:var(--green)}
+.icon{flex:none;fill:none;width:20px;height:20px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.box .icon{color:var(--green);width:23px;height:23px}
+input,button,select{font:inherit;color:inherit}
+input{outline:none!important;min-width:0;width:100%;border:none;background:transparent;height:46px;padding:0}
+input::-webkit-search-cancel-button{display:none}
+input::placeholder{color:#66746e}
+button{border:0;background:transparent;cursor:pointer;color:var(--green);font-weight:600;min-height:44px}
+#clear{font-size:1.6rem;width:44px;flex:none}
+.quick{gap:14px;color:var(--sub);font-size:.91rem;margin-top:9px;flex-wrap:wrap}
+.quick a{font-weight:600;line-height:2.15;border-bottom:1px dashed #9eb8a7}
+.content{display:grid;grid-template-columns:245px 1fr;gap:5%;padding:36px 2% 15px}
+aside{position:sticky;top:22px;align-self:start;max-height:95vh;overflow:auto}
+aside h2,.row{font-size:.91rem;color:var(--sub);margin:0 0 12px;font-weight:550;min-height:32px}
+aside h2{padding-left:12px;letter-spacing:.08em}
+.tabs a{border-radius:10px;padding:10px 12px;gap:12px;color:#41594f;min-height:47px;font-weight:530}
+.tabs span{margin-left:auto;font-size:.86rem;font-variant-numeric:tabular-nums;color:var(--sub)}
+.tabs a:hover,.tabs a[aria-current]{background:var(--mint);text-decoration:none;color:var(--green)}
+.tabs a[aria-current]{font-weight:700}
+.tabs a[aria-current] span{color:var(--green)}
+#top{display:inline-block;margin:17px 12px;text-decoration:none;font-size:.93rem}
+#mobile{display:none}
+section{margin:0 0 28px;background:#fffefa;border:1px solid var(--line);border-radius:17px;padding:0 25px;scroll-margin:20px}
+h2{font-size:1.24rem;gap:11px;margin:0;line-height:1.5;padding:21px 0}
+h2 .icon{color:var(--green);width:23px;height:23px}
+details{border-top:1px solid var(--line);scroll-margin:20px}
+summary{font-size:1.05rem;justify-content:space-between;cursor:pointer;list-style:none;line-height:1.65;min-height:63px;padding:15px 0;gap:14px;font-weight:565}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";background:linear-gradient(currentColor,currentColor) center/15px 1.6px no-repeat,linear-gradient(currentColor,currentColor) center/1.6px 15px no-repeat;width:24px;height:24px;color:var(--green);flex:none}
+details[open] summary::after{background-size:15px 1.6px,0}
+details[open] summary,summary:hover{color:var(--green)}
+details[open] summary{font-weight:700}
+.answer{color:#43564f;line-height:1.92;padding:0 5% 16px 0;overflow-wrap:anywhere}
+.answer p{margin:0 0 10px}
+strong{color:var(--ink);font-weight:610}
+.deep{font-size:.87rem;display:inline-block;padding:6px 0}
+.pro{color:#80501b;background:#f8edd2;font:650 .78rem/1.6 system-ui;vertical-align:middle;margin-left:8px;padding:0 7px}
+#empty{background:var(--paper);padding:1.5rem;border-radius:13px}
+#empty p{margin:0}
+#reset{padding:0;text-decoration:underline}
+.help{border-top:1px solid #cfd6cc;padding:21px 0}
+.help h2{padding:0}
+.help p,footer{font-size:.9rem;color:var(--sub)}
+footer{padding:23px 2% 34px;border-top:1px solid #cdd2c8}
+@media(max-width:850px){
+ .content{display:block;padding:22px 0 5px}aside{display:none}#mobile{display:block;background:transparent;padding:7px 5px;font-weight:600;font-size:1rem;border:1px solid #b6c6ba;border-radius:8px;max-width:60%;height:44px}.row{margin-bottom:14px}
+ .hero>svg{width:26%}.box{max-width:72%}
+}
+@media(max-width:680px){
+ header{min-height:68px}.logo{font-size:1.04rem;gap:7px}.logo i{font-size:18px;width:27px;line-height:27px}nav{gap:13px;font-size:.83rem}
+ .hero{padding:21px 5% 15px;border-radius:17px}.hero>svg{right:1%;top:9px;width:26%;height:96px}.kicker{gap:7px;font-size:.76rem}.kicker span{padding:2px 6px}
+ .hero p{font-size:.87rem;margin:12px 0}.box{max-width:none;padding:2px 3px 2px 12px;gap:8px}.box .icon{width:19px}
+ .quick{font-size:.83rem;gap:0 13px}.quick>span{display:none}
+ section{padding:0 16px;margin-bottom:20px}h2{font-size:1.13rem;padding:16px 0}summary{font-size:1rem;min-height:59px;gap:8px}
+ .answer{padding-right:0}.row{font-size:.85rem}footer{flex-wrap:wrap;gap:12px}
+}
+@media(max-width:370px){nav a:last-child{display:none}.hero>svg{width:21%}.kicker{font-size:.72rem}.quick{gap:0 9px}}
+body{overflow-wrap:anywhere}
+nav{gap:16px;flex-wrap:wrap;justify-content:flex-end}
+.language{display:flex;gap:6px;align-items:center;border:1px solid #95ac9f;background:#fffefa;padding:0 10px;border-radius:12px;color:var(--green)}
+#localePicker{font-size:16px;background:transparent;color:var(--ink);border:0;min-height:44px;max-width:185px;padding-inline:3px}
+h1,.kicker,.hero p,.quick{width:65%}
+h1{font-size:clamp(1.95rem,3.4vw,2.85rem);line-height:1.3;letter-spacing:0}
+.kicker{flex-wrap:wrap;gap:6px 12px}
+.quick{gap:4px 14px}
+.quick a{line-height:1.5;padding:6px 0}
+.tabs a{line-height:1.42;gap:10px}
+.tabs span{margin-inline-start:auto;margin-inline-end:0}
+.tabs a b{font-weight:inherit}
+section,h2,summary,summary>span,.content>div,.row,#mobile{min-width:0}
+#mobile{max-width:55%;text-overflow:ellipsis}
+footer,.row{gap:10px}
+footer{flex-wrap:wrap}
+.footnote{font-size:.9rem;margin:0 0 22px;color:var(--sub)}
+[dir=rtl] .hero>svg{left:3%;right:auto}
+[dir=rtl] .box{padding-inline:18px 7px}
+[dir=rtl] .answer{padding-inline:0 5%}
+[dir=rtl] .pro{margin-inline:8px 0}
+[dir=rtl] .hero{background:repeating-linear-gradient(transparent 0 33px,#48625410 33px 34px),var(--paper)}
+:lang(ur){line-height:2.1}
+@media(max-width:850px){.quick,.kicker,.hero p,h1{width:72%}.hero>svg{width:24%}nav>a{display:none}}
+@media(max-width:680px){
+ .kicker{width:72%;line-height:1.5;display:grid;justify-items:start;min-height:60px;align-content:center}
+ h1,.hero p,.quick{width:100%}
+ h1{font-size:1.75rem;margin-top:14px}
+ .hero>svg{height:80px;width:27%;top:10px}
+ .quick{font-size:.875rem;gap:1px 13px}
+ .quick a{padding-block:8px}
+ .language{padding:0 5px;gap:1px}
+ #localePicker{max-width:34vw}
+ .row{font-size:.9rem}
+ .tabs a{min-height:44px}
+ .hero p{margin:7px 0 13px}
+}
+@media(max-width:375px){.language .icon{display:none}#localePicker{max-width:35vw}.logo{font-size:.97rem}}
+</style></head>
+<body id="home">
+<header><a class="logo" href="index.html"><i aria-hidden="true">✓</i>Todo Matrix</a><nav><a href="index.html">支援首頁</a><a href="privacy.html">隱私權</a><label class="language"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><select id="localePicker" aria-label="語言"><option lang="id" value="id" dir="auto">Bahasa Indonesia</option><option lang="de" value="de" dir="auto">Deutsch</option><option lang="en" value="en" dir="auto">English</option><option lang="es" value="es" dir="auto">Español</option><option lang="fil" value="fil" dir="auto">Filipino</option><option lang="fr" value="fr" dir="auto">Français</option><option lang="ha" value="ha" dir="auto">Hausa</option><option lang="sw" value="sw" dir="auto">Kiswahili</option><option lang="pcm" value="pcm" dir="auto">Naijá Pidgin</option><option lang="pt-BR" value="pt-BR" dir="auto">Português (Brasil)</option><option lang="vi" value="vi" dir="auto">Tiếng Việt</option><option lang="tr" value="tr" dir="auto">Türkçe</option><option lang="el" value="el" dir="auto">Ελληνικά</option><option lang="ru" value="ru" dir="auto">Русский</option><option lang="ur" value="ur" dir="auto">اردو</option><option lang="ar" value="ar" dir="auto">العربية</option><option lang="arz" value="arz" dir="auto">مصري</option><option lang="mr" value="mr" dir="auto">मराठी</option><option lang="hi" value="hi" dir="auto">हिन्दी</option><option lang="bn" value="bn" dir="auto">বাংলা</option><option lang="ta" value="ta" dir="auto">தமிழ்</option><option lang="te" value="te" dir="auto">తెలుగు</option><option lang="th" value="th" dir="auto">ไทย</option><option lang="ja" value="ja" dir="auto">日本語</option><option lang="zh-Hans" value="zh-Hans" dir="auto">简体中文</option><option lang="zh-Hant" value="zh-Hant" dir="auto" selected>繁體中文</option><option lang="ko" value="ko" dir="auto">한국어</option></select></label></nav></header>
+<main>
+<div class="hero">
+<svg aria-hidden="true" viewBox="0 0 330 250" fill="none">
+<circle cx="162" cy="127" r="108" fill="#e5ede3"/>
+<g transform="rotate(8 186 125)"><rect x="87" y="35" width="191" height="192" rx="13" fill="#b7c9b8" stroke="#719782" stroke-width="2"/><path d="M230 200v39l11-9 11 9v-39" fill="#df995e" stroke="#a57349" stroke-width="2"/></g>
+<g transform="rotate(-8 159 118)" stroke="#335e50" stroke-width="2.4" stroke-linecap="round">
+<rect x="62" y="25" width="187" height="193" rx="13" fill="#fffdf6"/>
+<path d="M65 57h181"/><path d="M87 15v21m28-21v21m28-21v21m28-21v21m28-21v21m28-21v21" stroke-width="6"/>
+<g stroke="none"><rect x="80" y="70" width="45" height="40" rx="7" fill="#eac690"/><rect x="133" y="70" width="45" height="40" rx="7" fill="#bdd7cc"/><rect x="186" y="70" width="45" height="40" rx="7" fill="#c1d5e4"/>
+<rect x="80" y="117" width="45" height="40" rx="7" fill="#d3dabe"/><rect x="133" y="117" width="45" height="40" rx="7" fill="#35735d"/><rect x="186" y="117" width="45" height="40" rx="7" fill="#eab3a5"/>
+<rect x="80" y="164" width="45" height="40" rx="7" fill="#c1d5e4"/><rect x="133" y="164" width="45" height="40" rx="7" fill="#eac690"/><rect x="186" y="164" width="45" height="40" rx="7" fill="#bdd7cc"/></g>
+<path d="m145 137 7 7 14-15" stroke="white" stroke-width="4" stroke-linejoin="round"/></g>
+<g transform="rotate(33 264 152)" stroke="#39574d" stroke-width="2" stroke-linejoin="round"><rect x="251" y="74" width="24" height="123" rx="6" fill="#edb565"/><path d="M251 92h24v10h-24z" fill="#fffdf3"/><path d="M251 190h24l-12 29z" fill="#fee7c7"/><path d="M258 208h10l-5 11z" fill="#315c4e"/><path d="M259 104v84" stroke="#ffde9b" stroke-width="5"/></g>
+<path d="m22 111 14 4m-10-34 14 12m6-32 4 17" stroke="#c28b42" stroke-width="4" stroke-linecap="round"/>
+</svg>
+
+<div class="kicker"><span>2.0 預覽</span> iPhone 與 iPad 使用指南</div>
+<h1>常見問題</h1>
+<p>使用其他版本？ <a href="index.html#faq">1.x 版常見問題</a></p>
+<div class="box" role="search" hidden>
+<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 6 6"/></svg>
+
+<input type="search" id="query" aria-label="搜尋所有問答" placeholder="搜尋問題，例如每週重訓" autocomplete="off" maxlength="120"><button id="clear" aria-label="清除搜尋" hidden>×</button></div>
+<div class="quick"><span>常見查詢</span><a href="#weekly">每週重訓</a><a href="#pick">連結指標</a><a href="#timeline">年度時間線</a><a href="#restore">還原購買</a></div></div>
+<div class="content"><aside><h2>依主題瀏覽</h2><div class="tabs"><a href="#all" aria-current="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>全部問題<span>73</span></a><a href="#topic-goals"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18"/></svg><b>年度九宮格</b><span>8</span></a><a href="#topic-matrix"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><b>四象限與待辦</b><span>6</span></a><a href="#topic-repeat"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10V8a3 3 0 0 1 3-3h14l-3-3m3 3-3 3M21 14v2a3 3 0 0 1-3 3H4l3-3m-3 3 3 3"/></svg><b>重複任務與自動檢核</b><span>10</span></a><a href="#topic-manual"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 15 16 3l5 5L9 20l-6 1zM13 6l5 5"/></svg><b>手動指標</b><span>11</span></a><a href="#topic-progress"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l5-6 3 3 6-8"/></svg><b>年度進度與回顧</b><span>10</span></a><a href="#topic-focus"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 6v6l4 2"/></svg><b>現在焦點與計時</b><span>5</span></a><a href="#topic-weeks"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v15H3zM3 10h18M8 3v5M16 3v5M7 14h2m3 0h2m3 0h1M7 17h2m3 0h2"/></svg><b>人生週曆</b><span>5</span></a><a href="#topic-film"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM10 9l5 3-5 3z"/></svg><b>人生印記與影片</b><span>8</span></a><a href="#topic-settings"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h9m4 0h5M3 12h4m4 0h10M3 18h10m4 0h4M12 4h4v4h-4zM7 10h4v4H7zM13 16h4v4h-4z"/></svg><b>設定與 Pro 購買</b><span>10</span></a></div><a id="top" href="#home">↑ 回到搜尋</a></aside>
+<div><div class="row" id="all"><span id="status" role="status">全部問題 73</span><select id="mobile" aria-label="依主題瀏覽"><option value="all">全部主題</option><option value="topic-goals">年度九宮格 (8)</option><option value="topic-matrix">四象限與待辦 (6)</option><option value="topic-repeat">重複任務與自動檢核 (10)</option><option value="topic-manual">手動指標 (11)</option><option value="topic-progress">年度進度與回顧 (10)</option><option value="topic-focus">現在焦點與計時 (5)</option><option value="topic-weeks">人生週曆 (5)</option><option value="topic-film">人生印記與影片 (8)</option><option value="topic-settings">設定與 Pro 購買 (10)</option></select></div>
+<div id="empty" hidden><strong>沒有符合的問答</strong><p>可以試試「重複」「體重」或「還原」。</p><button id="reset">清除搜尋，查看全部</button></div>
+<div id="list"><section id="topic-goals"><h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18"/></svg>年度九宮格</h2><details id="start" data-keys="入門 使用 教學 計畫 規劃"><summary><span>第一次用 Todo Matrix，從哪裡開始？</span></summary><div class="answer"><p>先在<strong>「目標」</strong>寫下今年想達成的一件事，再選一個方向，把下一步放進<strong>「四象限」</strong>。準備開始時，到<strong>「現在焦點」</strong>選那件事。</p><p>例如想養成運動習慣，可以在<strong>「健康」</strong>新增<strong>「每週重訓三次」</strong>，連結四象限，再從今天的第一次開始。</p><a class="deep" href="#start" aria-label="本題連結 · 第一次用 Todo Matrix，從哪裡開始？">本題連結 ↗</a></div></details>
+<details id="mandala" data-keys="九宮格計畫法 曼陀羅計劃"><summary><span>什麼是曼陀羅九宮格？中間和旁邊八格要填什麼？</span></summary><div class="answer"><p>中間放年度目標，外圍八格放支持它的方向，例如工作、學習、健康、家庭、財務、創作、旅行和生活。點進一個方向，就能把它拆成更小的行動。可以只從一格開始。</p><a class="deep" href="#mandala" aria-label="本題連結 · 什麼是曼陀羅九宮格？中間和旁邊八格要填什麼？">本題連結 ↗</a></div></details>
+<details id="cells" data-keys="八十一格 64項"><summary><span>九宮格和 81 宮格有什麼不同？可以放幾個行動？</span></summary><div class="answer"><p>九宮格適合看全年的重點。點<strong>「81 宮格」</strong>可以一次看各方向和行動。每個方向最多 8 個行動，8 個方向合計 64 個。展開時方向名稱會重複出現，所以 81 格中有些是標題。四象限的待辦數量不受這個上限影響。</p><a class="deep" href="#cells" aria-label="本題連結 · 九宮格和 81 宮格有什麼不同？可以放幾個行動？">本題連結 ↗</a></div></details>
+<details id="custom" data-keys="item 圖標 icon 配色"><summary><span>方向名稱、圖示和顏色可以自己選嗎？</span></summary><div class="answer"><p>可以。在<strong>「目標」</strong>先點進要調整的方向，再點<strong>「編輯名稱」</strong>，換成喜歡的名稱、圖示和顏色，再儲存。點中間一格可編輯年度目標。想調整單一行動的顏色，打開該行動的編輯畫面。</p><a class="deep" href="#custom" aria-label="本題連結 · 方向名稱、圖示和顏色可以自己選嗎？">本題連結 ↗</a></div></details>
+<details id="link" data-keys="加入 連接 連結 代辦 待辦"><summary><span>怎麼把九宮格的行動放進四象限？</span></summary><div class="answer"><p>進入<strong>「目標」</strong>，點一個方向，再點空格。填入行動名稱，選要安排的象限後儲存。如果只是先寫下想法，選<strong>「只存九宮格」</strong>，就不會新增提醒事項。</p><a class="deep" href="#link" aria-label="本題連結 · 怎麼把九宮格的行動放進四象限？">本題連結 ↗</a></div></details>
+<details id="existing" data-keys="綁定 串接 重複新增"><summary><span>四象限裡已經有任務了，還要重打一遍嗎？</span></summary><div class="answer"><p>不用。打開九宮格的行動編輯畫面，點<strong>「連結現有四象限任務」</strong>，挑原來的那一筆。也能從四象限打開任務，在<strong>「所屬目標」</strong>選方向。這樣兩邊指向同一件事。</p><a class="deep" href="#existing" aria-label="本題連結 · 四象限裡已經有任務了，還要重打一遍嗎？">本題連結 ↗</a></div></details>
+<details id="unlink" data-keys="取消連結 刪除 解除綁定 滿了"><summary><span>「解除連結」和「移出九宮格」有什麼差別？</span></summary><div class="answer"><p><strong>「解除連結」</strong>保留格子裡的行動，停止和原任務連動。<strong>「移出九宮格」</strong>會把格子空出來。兩者都會保留原本的提醒事項。要騰出已滿的格子，選後者。</p><a class="deep" href="#unlink" aria-label="本題連結 · 「解除連結」和「移出九宮格」有什麼差別？">本題連結 ↗</a></div></details>
+<details id="recover" data-keys="移出 找不到 舊資料 恢復"><summary><span>不小心把只存九宮格的行動移出了，怎麼找回來？</span></summary><div class="answer"><p>回到<strong>「目標」</strong>，打開<strong>「已移出的本機行動」</strong>，找到原項目後點<strong>「復原」</strong>。若原來的位置或連結已改變，可能無法直接復原。原先有連結提醒事項的任務，請從四象限找回再連結。</p><a class="deep" href="#recover" aria-label="本題連結 · 不小心把只存九宮格的行動移出了，怎麼找回來？">本題連結 ↗</a></div></details>
+</section>
+<section id="topic-matrix"><h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>四象限與待辦</h2><details id="quadrants" data-keys="優先順序 艾森豪矩陣 Eisenhower"><summary><span>四個象限怎麼選？</span></summary><div class="answer"><p>先想這件事對目標有多重要，再想最晚何時得做。</p><p>重要又緊急選<strong>「立即處理」</strong>。重要但不緊急選<strong>「安排時間」</strong>。緊急但不重要選<strong>「快速或委派」</strong>。兩者都低選<strong>「延後或刪除」</strong>。最後一項只是分類，任務會保留。</p><a class="deep" href="#quadrants" aria-label="本題連結 · 四個象限怎麼選？">本題連結 ↗</a></div></details>
+<details id="add" data-keys="加號 新增事項 新增任務 編輯"><summary><span>怎麼新增或修改任務？</span></summary><div class="answer"><p>到<strong>「四象限」</strong>按右上角<strong>「＋」</strong>，輸入名稱、選象限，需要時設定截止日期與重複方式，再儲存。要改內容或換象限，點原任務的名稱。旁邊的圓圈用來勾選完成。</p><a class="deep" href="#add" aria-label="本題連結 · 怎麼新增或修改任務？">本題連結 ↗</a></div></details>
+<details id="filter" data-keys="消失 看不到 找不到 篩選"><summary><span>為什麼我只看到某個方向的任務？</span></summary><div class="answer"><p>從<strong>「查看此方向的四象限」</strong>進入時，清單會依方向篩選。回到年度九宮格，點<strong>「查看全部四象限」</strong>就能看其他任務。若仍找不到，檢查左上角的清單範圍，以及任務是否已完成或還沒到下一個重複日。</p><a class="deep" href="#filter" aria-label="本題連結 · 為什麼我只看到某個方向的任務？">本題連結 ↗</a></div></details>
+<details id="layout" data-keys="長條圖 統計圖 版面 象限分佈"><summary><span>在哪裡切換四格總覽、看象限分布？</span></summary><div class="answer"><p>在<strong>「四象限」</strong>右上方的工具列，點四格圖示切換清單和四格總覽。點長條圖圖示可以查看各象限分布。想看年度目標的進度，請到<strong>「目標」</strong>頁底部。</p><a class="deep" href="#layout" aria-label="本題連結 · 在哪裡切換四格總覽、看象限分布？">本題連結 ↗</a></div></details>
+<details id="reminders" data-keys="授權 權限 Reminders 空白 同步"><summary><span>為什麼要允許存取 Apple 提醒事項？</span></summary><div class="answer"><p>四象限會讀取提醒事項，新增和完成連結的任務也會寫回。若沒有看到清單，到裝置<strong>「設定」</strong>搜尋 Todo Matrix，確認提醒事項存取權限，再回到 App 檢查選取的清單。</p><a class="deep" href="#reminders" aria-label="本題連結 · 為什麼要允許存取 Apple 提醒事項？">本題連結 ↗</a></div></details>
+<details id="sync" data-keys="iCloud iPad 換手機 資料備份"><summary><span>手機和平板會看到相同的內容嗎？</span></summary><div class="answer"><p>四象限任務可透過 iCloud 的 Apple 提醒事項同步。<strong>「現在焦點」</strong>所選的任務也可透過 iCloud 同步。 提醒事項要看清單所用的帳號和同步設定。請確認兩台裝置都能在 Apple<strong>「提醒事項」</strong>看到同一份清單。</p><p>年度計畫、手動紀錄、每週彈性次數和人生印記保存在本機。即使任務同步了，這些資料也不會跟著清單一起搬到另一台裝置。</p><a class="deep" href="#sync" aria-label="本題連結 · 手機和平板會看到相同的內容嗎？">本題連結 ↗</a></div></details>
+</section>
+<section id="topic-repeat"><h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10V8a3 3 0 0 1 3-3h14l-3-3m3 3-3 3M21 14v2a3 3 0 0 1-3 3H4l3-3m-3 3 3 3"/></svg>重複任務與自動檢核</h2><details id="repeat-task" data-keys="循環 每個月 每一年 週期"><summary><span>可以每天、每週、每月或每年重複嗎？</span></summary><div class="answer"><p>可以。到<strong>「四象限」</strong>新增或編輯任務，設定<strong>「截止日期」</strong>，再從<strong>「重複」</strong>選擇頻率並儲存。固定每週一次用<strong>「每週」</strong>，一週想做幾次、日期自己排則用<strong>「每週彈性次數」</strong>。</p><a class="deep" href="#repeat-task" aria-label="本題連結 · 可以每天、每週、每月或每年重複嗎？">本題連結 ↗</a></div></details>
+<details id="next" data-keys="明天 下週 下個月 看不到 重複事項"><summary><span>重複任務打勾後怎麼消失了？什麼時候再出現？</span></summary><div class="answer"><p>完成這一次後，四象限會先收起下一次任務，等下一個到期日再顯示。例如每天懸吊 3 分鐘，今天完成，明天才再出現。每週、每月和每年也都等到下一個排定日期。</p><a class="deep" href="#next" aria-label="本題連結 · 重複任務打勾後怎麼消失了？什麼時候再出現？">本題連結 ↗</a></div></details>
+<details id="late" data-keys="跨日 過期 補打卡 補登 漏做 每天"><summary><span>昨天忘了懸吊，今天才打勾，算哪一天？</span></summary><div class="answer"><p>每日任務今天打勾，進度就算今天一次。昨天會留白，今天這一勾不會同時補上昨天。若要確認是否記到了，打開該方向的自動檢核，查看本週的日期標記。</p><a class="deep" href="#late" aria-label="本題連結 · 昨天忘了懸吊，今天才打勾，算哪一天？">本題連結 ↗</a></div></details>
+<details id="weekly" data-keys="每周運動三次 重訊 重訓3次 健身 自動檢核 每週三次"><summary><span>每週重訓三次，怎麼連到「健康」並自動累計？</span></summary><div class="answer"><p>① 先在<strong>「目標」</strong>選今年的計畫。② 到<strong>「四象限」</strong>按<strong>「＋」</strong>，輸入<strong>「重訓」</strong>，選象限，將<strong>「所屬目標」</strong>設為<strong>「健康」</strong>。</p><p>③ 設定截止日期，在<strong>「重複」</strong>選<strong>「每週彈性次數」</strong>，設成 3 次並儲存。④ 每次做完，在同一台裝置的四象限或現在焦點勾選。回<strong>「目標 → 健康」</strong>就能看到本週進度。</p><a class="deep" href="#weekly" aria-label="本題連結 · 每週重訓三次，怎麼連到「健康」並自動累計？">本題連結 ↗</a></div></details>
+<details id="weekly-next" data-keys="每週彈性次數 消失 連續 重複"><summary><span>每週做三次，為什麼第一次勾完就看不到了？</span></summary><div class="answer"><p>一天最多算一次。今天完成後先收起來，本週還沒達標，明天就會再出現。達到 3 次後，下週一才再出現。</p><p>例如週一、週三、週五各完成一次，本週就達標，週末不會再催你做第四次。</p><a class="deep" href="#weekly-next" aria-label="本題連結 · 每週做三次，為什麼第一次勾完就看不到了？">本題連結 ↗</a></div></details>
+<details id="apple-week" data-keys="每週重訓 循環 同步 重複任務"><summary><span>設定每週三次，為什麼 Apple 提醒事項顯示每天重複？</span></summary><div class="answer"><p>每週彈性次數讓你每天都有機會做，Apple 提醒事項會顯示每天重複。每週要做幾次、今天是否已做和何時收起，由 Todo Matrix 在本機判斷。請在這台裝置的四象限或現在焦點打勾。</p><a class="deep" href="#apple-week" aria-label="本題連結 · 設定每週三次，為什麼 Apple 提醒事項顯示每天重複？">本題連結 ↗</a></div></details>
+<details id="weekly-limit" data-keys="每週彈性次數 修改 重設"><summary><span>一週最多幾次？中途改次數會怎樣？</span></summary><div class="answer"><p>每週可選 1 到 7 次，以週一到週日為一週。如果本週已經有打勾紀錄，調整次數會從下週一生效，本週仍依原先的目標計算。</p><a class="deep" href="#weekly-limit" aria-label="本題連結 · 一週最多幾次？中途改次數會怎樣？">本題連結 ↗</a></div></details>
+<details id="zero" data-keys="不同步 沒有累計 沒增加 0/3 重訊"><summary><span>已經完成重訓，為什麼目標還是 0 次？</span></summary><div class="answer"><p>先確認你看的年度、方向和任務都正確。打開原任務，檢查<strong>「所屬目標」</strong>及<strong>「每週彈性次數」</strong>。只在名稱寫<strong>「每週三次」</strong>不會啟用計次。</p><p>彈性次數以這台裝置在四象限或現在焦點的完成操作為準。只讓計時器跑完、在其他裝置或 Apple 提醒事項裡打勾，都不會自動補入本機次數。</p><a class="deep" href="#zero" aria-label="本題連結 · 已經完成重訓，為什麼目標還是 0 次？">本題連結 ↗</a></div></details>
+<details id="auto" data-keys="手動檢核 達標周數 方向成果 每週運動"><summary><span>自動檢核怎麼看？月、年統計在哪裡？</span></summary><div class="answer"><p>到<strong>「目標 → 選擇方向 → 方向成果 · 自動檢核」</strong>。收合時看本週做了幾次。點那一項就能展開本月和全年達標週數、年度達標率、最長連續達標週數及年度累計。再點一次收起。</p><a class="deep" href="#auto" aria-label="本題連結 · 自動檢核怎麼看？月、年統計在哪裡？">本題連結 ↗</a></div></details>
+<details id="rate" data-keys="自動檢核 每週重訓 百分比 達成率"><summary><span>本週已做 1／3，為什麼年度達標率還是 0%？</span></summary><div class="answer"><p>本週看的是次數，1 次除以 3 次是 33.3%。年度看的是達標週數，做到第 3 次才會多 1 個達標週。</p><p>如果當年目標是 52 週，已達標 38 週，年度達標率就是 38 ÷ 52，約 73.1%。</p><a class="deep" href="#rate" aria-label="本題連結 · 本週已做 1／3，為什麼年度達標率還是 0%？">本題連結 ↗</a></div></details>
+</section>
+<section id="topic-manual"><h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 15 16 3l5 5L9 20l-6 1zM13 6l5 5"/></svg>手動指標</h2><details id="manual-start" data-keys="手動檢核 手動減和 手動紀錄 手動記錄"><summary><span>什麼時候需要手動指標？和自動檢核怎麼選？</span></summary><div class="answer"><p>想知道<strong>「重訓做了幾次」</strong>，連結重複任務，用自動檢核。想知道<strong>「體重多少、走了幾公里」</strong>，就用手動指標填入數值。兩種可以放在同一個方向。</p><a class="deep" href="#manual-start" aria-label="本題連結 · 什麼時候需要手動指標？和自動檢核怎麼選？">本題連結 ↗</a></div></details>
+<details id="multiple" data-keys="多個 兩個 手動指標 加號"><summary><span>健康裡能同時記錄體重和走路公里數嗎？</span></summary><div class="answer"><p>可以。進入<strong>「目標 → 健康」</strong>，按<strong>「手動指標」</strong>旁的<strong>「＋」</strong>新增體重，儲存後再按一次<strong>「＋」</strong>新增步行距離。兩項各有自己的單位、目標和歷史紀錄。之後更新數字，直接點原來那一項。</p><a class="deep" href="#multiple" aria-label="本題連結 · 健康裡能同時記錄體重和走路公里數嗎？">本題連結 ↗</a></div></details>
+<details id="pick" data-keys="手動指標 名稱選單 下拉 清單 指定 綁定 連結"><summary><span>按「＋」後，名稱可以直接選九宮格裡的行動嗎？</span></summary><div class="answer"><p>可以。在同一個方向按<strong>「手動指標」</strong>旁的<strong>「＋」</strong>，點<strong>「名稱 → 選擇行動」</strong>，選你剛建立的行動，填好數值和目標後儲存。下次點這格就可以更新指標。</p><p>只想自己輸入文字，就選<strong>「自訂名稱」</strong>。如果這個方向還沒有行動，會直接讓你輸入名稱。</p><a class="deep" href="#pick" aria-label="本題連結 · 按「＋」後，名稱可以直接選九宮格裡的行動嗎？">本題連結 ↗</a></div></details>
+<details id="occupied" data-keys="手動指標 名稱 灰色 選不到"><summary><span>為什麼我想選的行動不在清單裡，或不能選？</span></summary><div class="answer"><p>選單只列出同一方向的行動，每個行動只能連結一個手動指標。先檢查所在方向，再看是否已有別的指標連到那一格。要記體重和步行距離，請分別選兩個行動。</p><a class="deep" href="#occupied" aria-label="本題連結 · 為什麼我想選的行動不在清單裡，或不能選？">本題連結 ↗</a></div></details>
+<details id="relink" data-keys="手動指標 舊資料 重新命名 保留"><summary><span>已有手動紀錄，現在才連結行動，會不會重來？</span></summary><div class="answer"><p>打開原指標，在<strong>「名稱」</strong>選行動後儲存，已有數值和歷史會保留。要改連結的行動名稱，從<strong>「編輯行動」</strong>修改。改回<strong>「自訂名稱」</strong>可以解除指標連結。</p><p>移出行動後，指標紀錄仍保留。之後在空格新增其他行動，也不會自動接手原紀錄。</p><a class="deep" href="#relink" aria-label="本題連結 · 已有手動紀錄，現在才連結行動，會不會重來？">本題連結 ↗</a></div></details>
+<details id="weight" data-keys="體重 減重 公斤 kg 手動指標"><summary><span>想從 80 公斤降到 70 公斤，體重要怎麼填？</span></summary><div class="answer"><p>在<strong>「目標設定」</strong>選<strong>「從起點增減」</strong>，衡量方式填<strong>「公斤」</strong>，起始值填 80，目標值填 70。<strong>「目前數值」</strong>填今天量到的體重，再儲存。</p><p>例如今天是 78 公斤，已走完 10 公斤差距中的 2 公斤，達成率就是 20%。</p><a class="deep" href="#weight" aria-label="本題連結 · 想從 80 公斤降到 70 公斤，體重要怎麼填？">本題連結 ↗</a></div></details>
+<details id="walk" data-keys="步行 距離 公里 km 手動指標 累計"><summary><span>走路公里數要填今天走的，還是今年累積的？</span></summary><div class="answer"><p>追蹤方式選<strong>「累積」</strong>時，填到目前為止的總數。假設年度目標 500 公里，先前累計 20 公里，今天又走 5 公里，<strong>「目前數值」</strong>就填 25，達成率為 5%。</p><p>點數字可以直接輸入，也可以用<strong>「＋」</strong><strong>「−」</strong>微調。改完記得按<strong>「儲存」</strong>。</p><a class="deep" href="#walk" aria-label="本題連結 · 走路公里數要填今天走的，還是今年累積的？">本題連結 ↗</a></div></details>
+<details id="kind" data-keys="手動指標 追蹤方式 里程碑"><summary><span>「每週習慣」和「手動達標」怎麼用？</span></summary><div class="answer"><p><strong>「每週習慣」</strong>讓你自己填本週已做的次數。想勾任務就自動計次，請改用四象限的<strong>「每週彈性次數」</strong>。</p><p><strong>「手動達標」</strong>適合只需判斷有沒有做到的事，例如是否拿到證照。</p><a class="deep" href="#kind" aria-label="本題連結 · 「每週習慣」和「手動達標」怎麼用？">本題連結 ↗</a></div></details>
+<details id="included" data-keys="平均 成果 重複計算 權重"><summary><span>「計入方向達成率」要打開嗎？</span></summary><div class="answer"><p>希望這個指標影響該方向的整體成績，就打開。只想留下觀察紀錄，關掉也能繼續記。方向會平均計算自動檢核項目及有進度、已勾選計入的手動指標，每一項最多以 100% 計入。</p><p>同一行動已有自動檢核時，可以讓手動指標只記數據，避免同一件事影響兩次。更新手動數字也不會替你勾掉待辦。</p><a class="deep" href="#included" aria-label="本題連結 · 「計入方向達成率」要打開嗎？">本題連結 ↗</a></div></details>
+<details id="series" data-keys="手動指標 舊序列 趨勢斷掉"><summary><span>修改目標值、單位或起始值，舊紀錄會消失嗎？</span></summary><div class="answer"><p>只調整目標值，會沿用原來的紀錄。更換衡量單位、追蹤方式或起始值，會建立新的紀錄序列。舊資料仍可在歷史紀錄查看，新趨勢只比較同一序列的數值。</p><a class="deep" href="#series" aria-label="本題連結 · 修改目標值、單位或起始值，舊紀錄會消失嗎？">本題連結 ↗</a></div></details>
+<details id="remove" data-keys="刪掉 刪除 手動檢核 清除 重設"><summary><span>手動指標填錯了，怎麼刪一筆或移除整項？</span></summary><div class="answer"><p>只刪一筆，點進原指標，找到<strong>「歷史紀錄」</strong>，對要移除的那筆選<strong>「刪除」</strong>，再儲存。儲存前可用<strong>「復原」</strong>取消。</p><p>整項都不要了，選<strong>「移除手動指標與所有紀錄」</strong>，確認移除後再按<strong>「儲存」</strong>。這會連歷史一起移除，若只是要改數字，請直接編輯。</p><a class="deep" href="#remove" aria-label="本題連結 · 手動指標填錯了，怎麼刪一筆或移除整項？">本題連結 ↗</a></div></details>
+</section>
+<section id="topic-progress"><h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l5-6 3 3 6-8"/></svg>年度進度與回顧</h2><details id="annual" data-keys="核心目標成果 年度成果 年度目標達成率"><summary><span>「年度目標達成率」是八個方向的平均嗎？</span></summary><div class="answer"><p>這裡衡量九宮格正中央的年度目標。點<strong>「年度目標達成率」</strong>，設定你要衡量的成果、目標值和目前數值。例如今年想讀 30 本書，已讀 10 本，達成率是 33.3%。它和八個方向的平均、勾掉幾件待辦分開看。</p><a class="deep" href="#annual" aria-label="本題連結 · 「年度目標達成率」是八個方向的平均嗎？">本題連結 ↗</a></div></details>
+<details id="progress-view" data-keys="長條圖 圖表 統計 年度進度"><summary><span>年度統計圖在哪裡？「成果」和「行動」差在哪裡？</span></summary><div class="answer"><p>滑到<strong>「目標」</strong>頁面下方，點<strong>「年度進度」</strong>。<strong>「成果」</strong>看你離目標還有多遠，<strong>「行動」</strong>看安排的事情完成多少。</p><p>例如看完一本書可能要勾掉好幾個閱讀任務。想知道一年讀了幾本看成果，想知道哪些任務還沒做看行動。</p><a class="deep" href="#progress-view" aria-label="本題連結 · 年度統計圖在哪裡？「成果」和「行動」差在哪裡？">本題連結 ↗</a></div></details>
+<details id="timeline" data-keys="時間軸 年度時間線 進度線 節奏 進度比較 time"><summary><span>「顯示年度時間線」是什麼？要打開嗎？<span class="pro" dir="ltr">Pro</span></span></summary><div class="answer"><p>橙線標出今年已過的時間，讓你對照目標進度。例如一年過了約 50%，計畫讀 30 本書，已讀 10 本就是 33.3%，比平均進度慢約 16.7 個百分點。</p><p>在手動指標的<strong>「目標設定」</strong>裡可以開關。想穩定累積閱讀量、里程時很適合打開。若大部分工作都排在年底，可以關掉。這個開關不影響達成率，也不會新增提醒。</p><a class="deep" href="#timeline" aria-label="本題連結 · 「顯示年度時間線」是什麼？要打開嗎？">本題連結 ↗</a></div></details>
+<details id="pace" data-keys="橘線 橙線 時間軸 手動指標 顯示年度時間線"><summary><span>打開年度時間線後，為什麼沒看到線？<span class="pro" dir="ltr">Pro</span></span></summary><div class="answer"><p>請到<strong>「目標 → 年度進度 → 成果」</strong>查看。這項比較適用於<strong>「累積」</strong>和<strong>「從起點增減」</strong>。方向進度條只有在該方向僅有一個手動指標、已計入達成率，且沒有自動檢核時，才會標示年度時間位置。多個指標混合時不會顯示這條線。</p><a class="deep" href="#pace" aria-label="本題連結 · 打開年度時間線後，為什麼沒看到線？">本題連結 ↗</a></div></details>
+<details id="trend" data-keys="趨勢圖 月趨勢 折線圖 紀錄 圖表"><summary><span>想看體重或公里數的趨勢，怎麼操作？<span class="pro" dir="ltr">Pro</span></span></summary><div class="answer"><p>開啟<strong>「目標 → 年度進度 → 趨勢」</strong>，選方向，再選要看的手動指標。每個月取目前這組紀錄當月最後一次的數值。</p><p>某月沒填就沒有該月的數字。若只填過一個月，等下個月再更新一次，就能比較兩個月的變化。</p><a class="deep" href="#trend" aria-label="本題連結 · 想看體重或公里數的趨勢，怎麼操作？">本題連結 ↗</a></div></details>
+<details id="heat" data-keys="熱力圖 打卡 月曆 日曆"><summary><span>熱度圖上的日期代表什麼？<span class="pro" dir="ltr">Pro</span></span></summary><div class="answer"><p>在<strong>「年度進度 → 熱度」</strong>選月份，再點日期，查看當天完成的年度行動。這裡依行動的完成日期整理。想核對重訓每週做了幾次，請到該方向的<strong>「自動檢核」</strong>。</p><a class="deep" href="#heat" aria-label="本題連結 · 熱度圖上的日期代表什麼？">本題連結 ↗</a></div></details>
+<details id="year" data-keys="換年 跨年 2026 2027 鎖住 年份 歷年 封存"><summary><span>明年還看得到今年的計畫嗎？舊年度可以改嗎？</span></summary><div class="answer"><p>在<strong>「目標」</strong>點最上方的年份，選想看的那一年。每年的計畫各自保留，進入新年後，過去年度會鎖定供回顧。要調整新計畫，先切到新年度。</p><a class="deep" href="#year" aria-label="本題連結 · 明年還看得到今年的計畫嗎？舊年度可以改嗎？">本題連結 ↗</a></div></details>
+<details id="copy" data-keys="跨年 複製到明年 沿用 匯入"><summary><span>可以把 2027 年的計畫直接複製到 2028 年嗎？</span></summary><div class="answer"><p>可以。打開 2027 年的年份選單，選<strong>「複製到 2028 年」</strong>並確認。下一年必須是空白計畫，才不會蓋掉已經做好的規劃。</p><p>目標、配色和行動會保留。能核對的重複任務會沿用，其他行動只複製名稱。新年度的實績會重新累計。</p><a class="deep" href="#copy" aria-label="本題連結 · 可以把 2027 年的計畫直接複製到 2028 年嗎？">本題連結 ↗</a></div></details>
+<details id="review" data-keys="年終 年末 年度總結 12/31 封面 分享"><summary><span>12 月 31 日的年度回顧，錯過了還能看嗎？</span></summary><div class="answer"><p>可以。有年度內容時，年底會有回顧入口。即使當時沒打開，之後也能在<strong>「目標」</strong>切到要看的年份，滑到底部點<strong>「年度回顧」</strong>。</p><p>可以回看方向成果、年度目標達成率，製作年度紀念卡。還在可編輯年度時，也可以寫下給明年的話。</p><a class="deep" href="#review" aria-label="本題連結 · 12 月 31 日的年度回顧，錯過了還能看嗎？">本題連結 ↗</a></div></details>
+<details id="first-step" data-keys="一月 新年 年初 寫給明年的自己"><summary><span>新年出現的「第一步」從哪裡來？什麼時候消失？</span></summary><div class="answer"><p>它來自上一年回顧中留給自己的第一步。有填寫才會在新年 1 月 1 日到 7 日出現。第一週過後提示就會收起，仍可回到上一年度查看回顧。</p><a class="deep" href="#first-step" aria-label="本題連結 · 新年出現的「第一步」從哪裡來？什麼時候消失？">本題連結 ↗</a></div></details>
+</section>
+<section id="topic-focus"><h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 6v6l4 2"/></svg>現在焦點與計時</h2><details id="focus-one" data-keys="今日焦點 現在專注 切換 更換任務"><summary><span>「現在焦點」怎麼用？可以同時選幾件事？</span></summary><div class="answer"><p>一次選一件。點<strong>「現在焦點 → 選擇任務」</strong>，挑一筆四象限的待辦，再按<strong>「開始專注」</strong>。想換事情，先結束正在進行的計時，再點任務名稱更換。</p><a class="deep" href="#focus-one" aria-label="本題連結 · 「現在焦點」怎麼用？可以同時選幾件事？">本題連結 ↗</a></div></details>
+<details id="focus-add" data-keys="臨時專注 本機專注任務 新增任務"><summary><span>想臨時讀書，為什麼這裡沒有新增按鈕？</span></summary><div class="answer"><p>所有新任務都從<strong>「四象限 → ＋」</strong>建立。先新增<strong>「讀書」</strong>，回到<strong>「現在焦點」</strong>選它。這樣計時和完成操作都對應原本那筆任務。</p><a class="deep" href="#focus-add" aria-label="本題連結 · 想臨時讀書，為什麼這裡沒有新增按鈕？">本題連結 ↗</a></div></details>
+<details id="timer" data-keys="番茄時鐘 通知 自訂計時器 Pomodoro"><summary><span>番茄鐘一定是 25 分鐘嗎？怎麼改時間？</span></summary><div class="answer"><p>開始前點倒數圓圈的時間，可以選 15、25、45 分鐘，或自訂 1 到 180 分鐘。需要提醒時打開<strong>「時間到時通知我」</strong>，並允許裝置發送通知。</p><a class="deep" href="#timer" aria-label="本題連結 · 番茄鐘一定是 25 分鐘嗎？怎麼改時間？">本題連結 ↗</a></div></details>
+<details id="focus-done" data-keys="打勾 倒數 計時器 劃掉 消失"><summary><span>時間到了，任務就算完成嗎？</span></summary><div class="answer"><p>時間到只代表這一輪專注結束。事情做完了，再點任務旁的圓圈。任務會短暫劃線，從現在焦點消失，四象限也會一起完成。若是每週彈性任務，這次打勾才會計次。</p><a class="deep" href="#focus-done" aria-label="本題連結 · 時間到了，任務就算完成嗎？">本題連結 ↗</a></div></details>
+<details id="focus-total" data-keys="今天已專注 累計 秒數"><summary><span>「今天已專注」記的是什麼？</span></summary><div class="answer"><p>它加總今天實際專注的時間。即使預設 25 分鐘，提早結束時也只算實際專注的部分。想知道做了多久看這裡，想確認任務有沒有完成請看四象限。</p><a class="deep" href="#focus-total" aria-label="本題連結 · 「今天已專注」記的是什麼？">本題連結 ↗</a></div></details>
+</section>
+<section id="topic-weeks"><h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v15H3zM3 10h18M8 3v5M16 3v5M7 14h2m3 0h2m3 0h1M7 17h2m3 0h2"/></svg>人生週曆</h2><details id="life" data-keys="人生周曆 人生週歷 人生周易 壽命 生日"><summary><span>人生週曆的一格是一天還是一週？</span></summary><div class="answer"><p>一格代表從生日開始算的 7 天，每列代表一歲。到<strong>「目標 → 人生週曆 → 設定」</strong>填生日和預計年齡，就能看到走過及剩下的週數。部分年齡會有第 53 格，因為一年比 52 個整週多一兩天。</p><a class="deep" href="#life" aria-label="本題連結 · 人生週曆的一格是一天還是一週？">本題連結 ↗</a></div></details>
+<details id="remaining" data-keys="剩下 百分之幾 餘生"><summary><span>已過和剩餘百分比怎麼算？本週算在哪邊？</span></summary><div class="answer"><p>以你設定的預計年齡換算總週數，已走完的週數除以總週數就是已過比例。本週還沒結束，所以算在剩餘裡。這是依設定呈現的時間比例，可以隨時調整預計年齡。</p><a class="deep" href="#remaining" aria-label="本題連結 · 已過和剩餘百分比怎麼算？本週算在哪邊？">本題連結 ↗</a></div></details>
+<details id="dots" data-keys="顏色 圓圈 記號 影片"><summary><span>深色、淺色和小圓點各代表什麼？</span></summary><div class="answer"><p>顏色較淡的是已經過去的週，較鮮明的是未來。本週會特別標出，有人生印記的週還會有圓點。可先對照週曆上方的圖例，再點進去看那一週。</p><a class="deep" href="#dots" aria-label="本題連結 · 深色、淺色和小圓點各代表什麼？">本題連結 ↗</a></div></details>
+<details id="zoom" data-keys="放大 手指 點不到 日曆 七格"><summary><span>格子好小，怎麼準確點到某一天？</span></summary><div class="answer"><p>不用瞄準小方格。點想看的大概位置，從放大的<strong>「附近五週」</strong>依日期挑一週，再從七天的小九宮格選日期。找今天時可以直接用<strong>「本週」</strong>。</p><a class="deep" href="#zoom" aria-label="本題連結 · 格子好小，怎麼準確點到某一天？">本題連結 ↗</a></div></details>
+<details id="monday" data-keys="星期 週一 每週精華"><summary><span>為什麼人生週曆的一週不一定從星期一開始？</span></summary><div class="answer"><p>人生週曆從生日開始，每七天一格。每週彈性任務則從週一算到週日。查日常片段請看日期，查本週運動次數請看自動檢核。</p><a class="deep" href="#monday" aria-label="本題連結 · 為什麼人生週曆的一週不一定從星期一開始？">本題連結 ↗</a></div></details>
+</section>
+<section id="topic-film"><h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM10 9l5 3-5 3z"/></svg>人生印記與影片</h2><details id="quick" data-keys="今日印記 一秒日記 人生印記 快拍 錄影 錄音 人聲印記"><summary><span>最快怎麼記下今天的人生印記？<span class="pro" dir="ltr">Pro</span></span></summary><div class="answer"><p>點底部右側的<strong>「今日印記」</strong>進入快拍。確認要拍的畫面，再按錄製鍵錄一秒。也能用<strong>「選取影片」</strong>從現有影片挑一段。今天已經記過時，入口會讓你查看今天的印記。</p><a class="deep" href="#quick" aria-label="本題連結 · 最快怎麼記下今天的人生印記？">本題連結 ↗</a></div></details>
+<details id="daily" data-keys="補拍 上傳 匯入 照片 每日一秒"><summary><span>一定要每天拍嗎？能補以前的日子嗎？<span class="pro" dir="ltr">Pro</span></span></summary><div class="answer"><p>只記想留下的日子就好，做合輯會跳過空白日期。要補記，從<strong>「人生週曆」</strong>選過去那一週和日期，再選取影片。每一天保留一個片段，改選已有片段的日期時，請先確認是否要替換。</p><a class="deep" href="#daily" aria-label="本題連結 · 一定要每天拍嗎？能補以前的日子嗎？">本題連結 ↗</a></div></details>
+<details id="clip-goal" data-keys="所屬目標 人生印記 分類"><summary><span>一秒影片需要連結年度目標嗎？<span class="pro" dir="ltr">Pro</span></span></summary><div class="answer"><p>可以選<strong>「不連結」</strong>，也可以依記錄日期所屬的年度選一個方向，例如旅行或家庭。連結方便回顧，儲存片段不會自動完成四象限任務。</p><a class="deep" href="#clip-goal" aria-label="本題連結 · 一秒影片需要連結年度目標嗎？">本題連結 ↗</a></div></details>
+<details id="camera" data-keys="相機 權限 無聲 錄音 麥克風 音軌"><summary><span>為什麼快拍沒有聲音？不開相機還能用嗎？</span></summary><div class="answer"><p>人生印記保留一秒畫面，不錄製麥克風聲音。若不想開放相機，可以使用<strong>「選取影片」</strong>。相機權限關閉時，仍能規劃目標、使用四象限或查看已有片段。</p><a class="deep" href="#camera" aria-label="本題連結 · 為什麼快拍沒有聲音？不開相機還能用嗎？">本題連結 ↗</a></div></details>
+<details id="represent" data-keys="每週精選 每週精華"><summary><span>「本週代表」怎麼選？不選會怎樣？<span class="pro" dir="ltr">Pro</span></span></summary><div class="answer"><p>進入那一週，使用<strong>「本週代表」</strong>選擇想保留在精華裡的片段。製作合輯時會優先採用日期範圍內的代表。若沒有指定、代表已刪除或不在選取範圍，就選該週範圍內最早的一段。</p><a class="deep" href="#represent" aria-label="本題連結 · 「本週代表」怎麼選？不選會怎樣？">本題連結 ↗</a></div></details>
+<details id="movie" data-keys="短影片 剪輯 旅行 合輯 月度 季度 年度回顧 日期範圍"><summary><span>要等到年底才能做影片嗎？可以只做一趟旅行嗎？<span class="pro" dir="ltr">Pro</span></span></summary><div class="answer"><p>不用等年底。從<strong>「目標 → 人生週曆 → 人生印記」</strong>打開片段清單，選<strong>「影片回顧」</strong>，選月份、季度、年度，或用自訂起訖日期選出旅程。合輯依你在 App 裡記錄的日期取片，跨月時也照這個日期歸類。</p><p>選好精華或完整版後先預覽，滿意再點<strong>「分享影片」</strong>或<strong>「儲存到檔案」</strong>。</p><a class="deep" href="#movie" aria-label="本題連結 · 要等到年底才能做影片嗎？可以只做一趟旅行嗎？">本題連結 ↗</a></div></details>
+<details id="length" data-keys="365秒 六分鐘 每週一秒 一年"><summary><span>「每週精華」和「每天完整版」差在哪裡？一定是 52 秒嗎？<span class="pro" dir="ltr">Pro</span></span></summary><div class="answer"><p>每週精華從每個有紀錄的週挑一段。每天完整版會收入範圍內所有有紀錄的日子。空白日和空白週都略過，所以長度取決於實際片段數。</p><p>例如旅途中在同一週記了 4 天，精華有 1 段，完整版有 4 段。</p><a class="deep" href="#length" aria-label="本題連結 · 「每週精華」和「每天完整版」差在哪裡？一定是 52 秒嗎？">本題連結 ↗</a></div></details>
+<details id="delete-clip" data-keys="隱私 上傳 相簿 備份 匯出 下載"><summary><span>刪除印記會刪掉相簿原片嗎？怎樣保留副本？</span></summary><div class="answer"><p>刪除會移除 App 裡的片段和相關連結。原本從<strong>「照片」</strong>選取的影片和已另存的副本仍會保留。若是直接用快拍錄的，刪除前請先打開片段，使用<strong>「儲存到檔案」</strong>保留一份。</p><a class="deep" href="#delete-clip" aria-label="本題連結 · 刪除印記會刪掉相簿原片嗎？怎樣保留副本？">本題連結 ↗</a></div></details>
+</section>
+<section id="topic-settings"><h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h9m4 0h5M3 12h4m4 0h10M3 18h10m4 0h4M12 4h4v4h-4zM7 10h4v4H7zM13 16h4v4h-4z"/></svg>設定與 Pro 購買</h2><details id="appearance" data-keys="主題 深色模式 暗色 顏色"><summary><span>晴空白、星夜藍在哪裡切換？</span></summary><div class="answer"><p>點右上角齒輪進入<strong>「設定」</strong>，在<strong>「外觀」</strong>選晴空白或星夜藍。想讓畫面隨裝置的淺色與深色模式改變，選<strong>「跟隨系統」</strong>。</p><a class="deep" href="#appearance" aria-label="本題連結 · 晴空白、星夜藍在哪裡切換？">本題連結 ↗</a></div></details>
+<details id="language" data-keys="English Greek 語系 希臘文 幾種語言"><summary><span>可以直接換語言嗎？有希臘語嗎？</span></summary><div class="answer"><p>在<strong>「設定 → 語言」</strong>選擇想使用的語言，或跟隨系統。2.0 的 App 介面有 27 種語言，包含繁體中文、簡體中文、英文和希臘語。</p><a class="deep" href="#language" aria-label="本題連結 · 可以直接換語言嗎？有希臘語嗎？">本題連結 ↗</a></div></details>
+<details id="names" data-keys="多語 翻譯 中英文 預設值"><summary><span>改成英文後，為什麼有些九宮格名稱還是中文？</span></summary><div class="answer"><p>預設名稱會隨介面語言切換，例如<strong>「健康」</strong>會變成 Health。你自己修改過的名稱、寫下的目標和任務會保留原文。要改這些文字，請編輯原項目。</p><a class="deep" href="#names" aria-label="本題連結 · 改成英文後，為什麼有些九宮格名稱還是中文？">本題連結 ↗</a></div></details>
+<details id="version" data-keys="版本號 版號 設定 Build"><summary><span>怎麼知道自己用哪個版本？為什麼找不到這裡的功能？</span></summary><div class="answer"><p>到右上角齒輪<strong>「設定」</strong>查看版本和版號。這份指南對應 Todo Matrix 2.0 的 iPhone 和 iPad 介面。若使用 1.x，可先看支援首頁的快速開始與常見問題。</p><a class="deep" href="#version" aria-label="本題連結 · 怎麼知道自己用哪個版本？為什麼找不到這裡的功能？">本題連結 ↗</a></div></details>
+<details id="json-export" data-keys="JSON 備份 备份 匯出 导出 還原 iCloud"><summary><span>「年度目標 · 儲存到檔案」的 JSON 是備份嗎？有什麼用？</span></summary><div class="answer"><p>這是匯出當下各年度計畫、行動、手動指標與每週紀錄的快照。可以留底比對，或轉成試算表分析。不含人生週曆設定、已移出行動的復原清單、影片或完整的提醒事項資料庫。這個版本無法從 JSON 還原。若存到 iCloud Drive，同步的只有檔案本身。</p><a class="deep" href="#json-export" aria-label="本題連結 · 「年度目標 · 儲存到檔案」的 JSON 是備份嗎？有什麼用？">本題連結 ↗</a></div></details>
+<details id="ipad" data-keys="平板 小螢幕 iPhone"><summary><span>iPad 也能滿版使用嗎？</span></summary><div class="answer"><p>可以。版面會依可用寬度調整。如果同時開了其他 App 或正在使用窄視窗，請先放大 Todo Matrix 視窗或切換全螢幕，讓格子和文字有更多空間。</p><a class="deep" href="#ipad" aria-label="本題連結 · iPad 也能滿版使用嗎？">本題連結 ↗</a></div></details>
+<details id="free" data-keys="一般版 試用 付費 收費 免費功能 解鎖"><summary><span>免費版可以用什麼？哪些功能需要 Pro？</span></summary><div class="answer"><p>免費版可管理不限數量的待辦、使用重複任務和現在焦點、每年建立一份九宮格計畫、連結行動、追蹤基本成果及查看年度回顧。</p><p>Pro 提供月趨勢、熱度和年度時間比較等進階統計，以及人生印記快拍、匯入、每週精選與影片合輯。已有的紀錄和片段仍可查看，已有片段可以匯出。</p><a class="deep" href="#free" aria-label="本題連結 · 免費版可以用什麼？哪些功能需要 Pro？">本題連結 ↗</a></div></details>
+<details id="purchase" data-keys="買斷 價格 多少錢 訂閱 升級"><summary><span>Pro 是每個月扣款嗎？要去哪裡買？</span></summary><div class="answer"><p>Pro 是一次買斷，沒有月費或自動續訂。從<strong>「設定」</strong>開啟 Todo Matrix Pro，購買前先確認 Apple 顯示的所在地區價格。只想看說明時，可以直接關閉購買頁。</p><a class="deep" href="#purchase" aria-label="本題連結 · Pro 是每個月扣款嗎？要去哪裡買？">本題連結 ↗</a></div></details>
+<details id="restore" data-keys="恢復購買 跨裝置 還原購買 已購買 離線 重新安裝"><summary><span>換手機、重裝或買過了卻沒解鎖，怎麼還原？</span></summary><div class="answer"><p>確認裝置的<strong>「媒體與購買項目」</strong>使用原購買帳號，連上網路，到<strong>「設定 → Todo Matrix Pro → 還原購買」</strong>。若暫時無法驗證，先確認網路和帳號再重試。</p><p>還原購買是找回 Pro 使用權。本機的年度計畫、手動紀錄與人生印記影片需另外保留，請勿為排除購買問題直接刪除 App。</p><a class="deep" href="#restore" aria-label="本題連結 · 換手機、重裝或買過了卻沒解鎖，怎麼還原？">本題連結 ↗</a></div></details>
+<details id="pending" data-keys="家長拒絕 待核准 購買失敗 取消 還原購買"><summary><span>購買顯示等待核准，或家長拒絕後該怎麼辦？</span></summary><div class="answer"><p>等待核准時可先關閉購買頁，繼續使用免費功能，不用重複送出。取消或遭拒絕不會解鎖 Pro，也不會刪除既有紀錄。若 Apple 已確認購買但仍未解鎖，再用<strong>「還原購買」</strong>查詢。</p><a class="deep" href="#pending" aria-label="本題連結 · 購買顯示等待核准，或家長拒絕後該怎麼辦？">本題連結 ↗</a></div></details>
+</section>
+</div>
+<div class="help"><h2>還有問題嗎？</h2><p>請附上版本、裝置型號與操作步驟。GitHub Issues 是公開頁面，請先遮住帳號、訂單、私人待辦與照片。</p><a href="https://github.com/phillon77/todomatrix-support/issues">前往 GitHub Issues ↗</a></div></div></div></main>
+<footer><a href="#home">↑ 回到頂端</a><a href="index.html">支援首頁</a><span>Todo Matrix · <a href="privacy.html">隱私權政策</a></span></footer>
+<script>(()=>{
+const menu=document.querySelector('#localePicker');
+const codes=Array.from(menu.options,o=>o.value);
+const here=document.documentElement.lang;
+function page(l){return 'faq-'+l+'.html'}
+if(location.pathname.endsWith('/faq.html')){
+ let lang;
+ try{lang=localStorage.getItem('tm-faq-language')}catch{}
+ if(!codes.includes(lang)){
+  lang=(navigator.languages||[navigator.language]).map(code=>{
+   const key=code.toLowerCase(),base=key.split('-')[0];
+   if(base==='zh')return /hant|tw|hk|mo/.test(key)&&!key.includes('hans')?'zh-Hant':'zh-Hans';
+   if(base==='pt')return 'pt-BR';
+   if(base==='tl')return 'fil';
+   return base;
+  }).find(l=>codes.includes(l))||'en';
+ }
+ if(lang!==here){location.replace(page(lang)+location.hash);return}
+}
+menu.value=here;
+menu.addEventListener('change',()=>{
+ try{localStorage.setItem('tm-faq-language',menu.value)}catch{}
+ const open=Array.from(document.querySelectorAll('details[open]:not([hidden])')).find(d=>{
+  const r=d.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight;
+ });
+ location.href=page(menu.value)+(open?'#'+open.id:location.hash);
+});
+})();
+
+(function(){
+const get=id=>document.getElementById(id),q=get('query'),select=get('mobile'),clear=get('clear'),map={"並": "并", "佈": "布", "來": "来", "個": "个", "側": "侧", "備": "备", "傳": "传", "僅": "仅", "價": "价", "優": "优", "儲": "储", "內": "内", "兩": "两", "別": "别", "刪": "删", "則": "则", "剛": "刚", "創": "创", "劃": "划", "動": "动", "務": "务", "勢": "势", "匯": "汇", "區": "区", "卻": "却", "問": "问", "啟": "启", "單": "单", "嗎": "吗", "圍": "围", "圓": "圆", "圖": "图", "壽": "寿", "學": "学", "宮": "宫", "實": "实", "寫": "写", "寬": "宽", "將": "将", "專": "专", "尋": "寻", "對": "对", "屬": "属", "帳": "帐", "幾": "几", "彈": "弹", "後": "后", "從": "从", "復": "复", "慣": "惯", "應": "应", "懸": "悬", "採": "采", "換": "换", "擇": "择", "據": "据", "敗": "败", "數": "数", "斷": "断", "於": "于", "時": "时", "暫": "暂", "曆": "历", "書": "书", "會": "会", "條": "条", "標": "标", "樣": "样", "機": "机", "檔": "档", "檢": "检", "權": "权", "歡": "欢", "歲": "岁", "歷": "历", "歸": "归", "決": "决", "沒": "没", "淺": "浅", "減": "减", "準": "准", "滿": "满", "為": "为", "無": "无", "熱": "热", "現": "现", "環": "环", "畫": "画", "當": "当", "發": "发", "確": "确", "種": "种", "稱": "称", "積": "积", "穩": "稳", "筆": "笔", "節": "节", "範": "范", "篩": "筛", "簡": "简", "紀": "纪", "約": "约", "級": "级", "終": "终", "組": "组", "結": "结", "絕": "绝", "給": "给", "統": "统", "綁": "绑", "經": "经", "網": "网", "緊": "紧", "線": "线", "編": "编", "總": "总", "績": "绩", "繼": "继", "續": "续", "羅": "罗", "習": "习", "聲": "声", "臘": "腊", "臨": "临", "與": "与", "舊": "旧", "華": "华", "著": "着", "蓋": "盖", "藍": "蓝", "處": "处", "號": "号", "螢": "萤", "補": "补", "裝": "装", "裡": "里", "製": "制", "複": "复", "見": "见", "規": "规", "視": "视", "覽": "览", "觀": "观", "訂": "订", "計": "计", "訊": "讯", "訓": "训", "訖": "讫", "記": "记", "設": "设", "許": "许", "詢": "询", "試": "试", "話": "话", "該": "该", "認": "认", "語": "语", "說": "说", "調": "调", "請": "请", "證": "证", "譯": "译", "讀": "读", "變": "变", "讓": "让", "財": "财", "買": "买", "費": "费", "資": "资", "購": "购", "趨": "趋", "蹤": "踪", "軌": "轨", "軸": "轴", "較": "较", "載": "载", "輪": "轮", "輯": "辑", "輸": "输", "辦": "办", "這": "这", "連": "连", "週": "周", "進": "进", "運": "运", "過": "过", "達": "达", "遠": "远", "適": "适", "選": "选", "還": "还", "邊": "边", "鈕": "钮", "錄": "录", "錢": "钱", "錯": "错", "鍵": "键", "鎖": "锁", "鐘": "钟", "長": "长", "門": "门", "閉": "闭", "開": "开", "間": "间", "閱": "阅", "關": "关", "陣": "阵", "階": "阶", "際": "际", "隨": "随", "隱": "隐", "離": "离", "響": "响", "頁": "页", "項": "项", "順": "顺", "須": "须", "預": "预", "頻": "频", "題": "题", "顏": "颜", "類": "类", "顧": "顾", "顯": "显", "風": "风", "養": "养", "餘": "余", "騰": "腾", "驗": "验", "體": "体", "鮮": "鲜", "麥": "麦", "麼": "么", "點": "点", "齒": "齿", "齡": "龄", "臺": "台", "裏": "里", "啓": "启"};
+const sections=Array.from(document.querySelectorAll('#list section')),links=Array.from(document.querySelectorAll('.tabs a'));
+const fold=s=>Array.from(s.normalize('NFKC').toLocaleLowerCase(document.documentElement.lang),x=>map[x]||x).join('').replace(/重讯/g,'重训').replace(/记录/g,'纪录').replace(/计划/g,'计画').replace(/连结/g,'连接').replace(/链接/g,'连接').replace(/\s+/g,'');
+const indexed=sections.map(s=>[s,Array.from(s.querySelectorAll('details'),d=>[d,fold(d.querySelector("summary").textContent+" "+Array.from(d.querySelectorAll("p"),p=>p.textContent).join(" ")+' '+d.dataset.keys)])]);
+function show(group='all'){
+ const words=q.value.trim().split(/\s+/).map(fold).filter(Boolean);
+ let n=0;
+ for (const [s,rows] of indexed){
+  let count=0;
+  for(const [d,t] of rows){
+   const hit=(group==='all'||s.id===group)&&words.every(w=>t.includes(w));
+   d.hidden=!hit;
+   if(hit)count++;
+  }
+  s.hidden=!count;n+=count;
+ }
+ links.forEach(a=>a.hash==='#'+group?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+ select.value=group;
+ clear.hidden=!q.value;
+ get('empty').hidden=n!==0;
+ get('status').textContent=(words.length?"搜尋結果":(group==='all'?"全部問題":''))+' '+n;
+}
+function search(){
+ if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+ show();
+}
+function reset(){q.value='';search();q.focus()}
+function go(id,scroll=true){
+ const target=get(id);
+ const category=target&&target.matches('#list section');
+ q.value='';show(category?id:'all');
+ if(!target)return;
+ if(target.tagName==='DETAILS'){
+  target.open=true;
+  target.querySelector('summary').focus({preventScroll:true});
+ }
+ if(scroll)(category?get('all'):target).scrollIntoView({block:'start'});
+}
+q.addEventListener('input',search);
+q.addEventListener('keydown',e=>{if(e.key==='Escape')reset()});
+clear.onclick=get('reset').onclick=reset;
+select.onchange=()=>{location.hash=select.value};
+window.addEventListener('hashchange',()=>go(location.hash.slice(1)));
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#"]');
+ if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ if(a.classList.contains("deep") && navigator.clipboard){
+  navigator.clipboard.writeText(new URL('faq-'+document.documentElement.lang+'.html'+a.hash,location.href).href).then(()=>{
+   a.textContent="已複製本題連結"+' ✓';
+   setTimeout(()=>a.textContent="本題連結"+' ↗',2400);
+  }).catch(()=>{});
+ }
+ if(a.hash===location.hash){e.preventDefault();go(a.hash.slice(1))}
+});
+document.querySelector('.box').hidden=false;
+if(location.hash)go(location.hash.slice(1));else show();
+})();
+</script>
+</body></html>
